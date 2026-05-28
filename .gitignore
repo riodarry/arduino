@@ -1,0 +1,8 @@
+.DS_Store
+*.zip
+*.rar
+*.7z
+arduino_secrets.h
+secrets.h
+*.tmp
+*.bak
